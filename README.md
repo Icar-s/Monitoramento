@@ -49,13 +49,13 @@ O relatório é gerado em JSON e segue este formato:
    "github.com": 1800000
   }
 }
-
+```
 Os valores representam tempo em milissegundos.
 
 ## Estrutura do projeto
 
-time-tracker-extension/
-    ├── manifest.json
-    ├── background.js
-    ├── popup.html
-    ├── popup.js
+time-tracker-extension/\n
+    ├── manifest.json\n
+    ├── background.js\n
+    ├── popup.html\n
+    ├── popup.js\n
