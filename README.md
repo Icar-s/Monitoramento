@@ -51,4 +51,10 @@ O relatório é gerado em JSON e segue este formato:
 
 Os valores representam tempo em milissegundos.
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
+
+time-tracker-extension/
+    ├── manifest.json
+    ├── background.js
+    ├── popup.html
+    ├── popup.js
