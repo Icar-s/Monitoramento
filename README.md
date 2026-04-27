@@ -41,6 +41,7 @@ A extensão roda em background e:
 
 O relatório é gerado em JSON e segue este formato:
 
+```json
 {
   "date": "2026-04-27T00:00:00.000Z",
   "data": {
